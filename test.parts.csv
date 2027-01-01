@@ -1,0 +1,7 @@
+_id,partNumber,name,category,location,reorderLevel,quantity,createdAt,updatedAt,__v
+6b3780d543f2f444c84efc88,FL-101,Oil filter,Filters,"Back store, shelf 1",4,10,2027-01-01T10:32:53.771Z,2027-01-01T10:32:53.771Z,0
+6b3780d543f2f444c84efc8a,FL-102,Air filter,Filters,"Back store, shelf 1",5,3,2027-01-01T10:32:53.975Z,2027-01-01T10:32:53.975Z,0
+6b3780d643f2f444c84efc8c,BK-201,Brake pad set,Brakes,Showroom floor,4,12,2027-01-01T10:32:54.162Z,2027-01-01T10:32:54.162Z,0
+6b3780d643f2f444c84efc8e,BK-202,Brake cable,Brakes,Showroom floor,6,0,2027-01-01T10:32:54.388Z,2027-01-01T10:32:54.388Z,0
+6b3780d643f2f444c84efc8f,EL-301,Headlight bulb,Electrical,"Back store, shelf 2",10,40,2027-01-01T10:32:54.485Z,2027-01-01T10:32:54.485Z,0
+6b3780d643f2f444c84efc91,EL-302,Fuse 15A,Electrical,"Back store, shelf 2",20,18,2027-01-01T10:32:54.691Z,2027-01-01T10:32:54.691Z,0

@@ -1,0 +1,19 @@
+@import "@fontsource/barlow/400.css";
+@import "@fontsource/barlow/500.css";
+@import "@fontsource/barlow/600.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Barlow, system-ui, sans-serif;
+  --color-navy: #17407f;
+  --color-navy-dark: #0f2d5c;
+  --color-signal: #ffc61a;
+}
+
+@layer components {
+  .input { @apply w-full rounded border border-slate-400 bg-white px-3 py-2; }
+  .label { @apply grid gap-1 font-medium; }
+  .btn { @apply cursor-pointer rounded bg-navy px-4 py-2 font-semibold text-white hover:bg-navy-dark disabled:cursor-default disabled:opacity-60; }
+  .btn-light { @apply cursor-pointer rounded border border-navy bg-white px-4 py-2 font-semibold text-navy hover:bg-slate-100 disabled:opacity-60; }
+  .error { @apply rounded border-l-4 border-red-700 bg-red-50 px-3 py-2 text-red-800; }
+}

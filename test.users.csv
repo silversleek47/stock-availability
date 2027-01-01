@@ -1,0 +1,3 @@
+_id,name,email,password,role,createdAt,updatedAt,__v
+6b378421b9ee4d03fe4ca8f2,Monu,manager@demo.com,password123,manager,2027-01-01T10:46:57.740Z,2027-01-01T10:46:57.740Z,0
+6b378453b9ee4d03fe4ca8f3,user1,user1@gmail.com,user1pass,staff,2027-01-01T10:47:47.410Z,2027-01-01T10:47:47.410Z,0
